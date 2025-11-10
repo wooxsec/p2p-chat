@@ -1,4 +1,4 @@
-module chat
+module p2pchat
 
 go 1.24.6
 
